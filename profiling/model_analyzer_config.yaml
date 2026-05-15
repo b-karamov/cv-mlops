@@ -1,0 +1,20 @@
+model_repository: /workspace/model_repository
+checkpoint_directory: /workspace/profiling/results/checkpoints
+export_path: /workspace/profiling/results/reports
+triton_launch_mode: local
+triton_server_path: /opt/tritonserver/bin/tritonserver
+run_config_search_disable: true
+
+batch_sizes: [8, 16]
+concurrency: [4, 8, 16]
+
+profile_models:
+  tiny_cv_classifier:
+    cpu_only: true
+    model_config_parameters:
+      max_batch_size: [16, 32]
+      dynamic_batching:
+        max_queue_delay_microseconds: [0, 250]
+      instance_group:
+        - kind: KIND_CPU
+          count: [1, 2, 4]

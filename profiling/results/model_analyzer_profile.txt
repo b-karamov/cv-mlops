@@ -1,0 +1,264 @@
+
+=============================
+== Triton Inference Server ==
+=============================
+
+NVIDIA Release 26.04 (build 304383828)
+Triton Server Version 2.68.0
+
+Copyright (c) 2018-2025, NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+[Model Analyzer] Starting a local Triton Server
+[Model Analyzer] No checkpoint file found, starting a fresh run.
+[Model Analyzer] Profiling server only metrics...
+[Model Analyzer] 
+[Model Analyzer] Starting manual brute search
+[Model Analyzer] 
+[Model Analyzer] Creating model config: tiny_cv_classifier_config_default
+[Model Analyzer] 
+[Model Analyzer] Profiling tiny_cv_classifier_config_default: client batch size=8, concurrency=4
+[Model Analyzer] WARNING: One or more models are running on the CPU, but CPU metric(s) are not being collected
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_default: client batch size=8, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_default: client batch size=8, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_default: client batch size=16, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_default: client batch size=16, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_default: client batch size=16, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Creating model config: tiny_cv_classifier_config_0
+[Model Analyzer]   Setting dynamic_batching to {'max_queue_delay_microseconds': 0}
+[Model Analyzer]   Setting instance_group to [{'kind': 'KIND_CPU', 'count': 1}]
+[Model Analyzer]   Setting max_batch_size to 16
+[Model Analyzer] 
+[Model Analyzer] Creating model config: tiny_cv_classifier_config_1
+[Model Analyzer]   Setting dynamic_batching to {'max_queue_delay_microseconds': 0}
+[Model Analyzer]   Setting instance_group to [{'kind': 'KIND_CPU', 'count': 1}]
+[Model Analyzer]   Setting max_batch_size to 32
+[Model Analyzer] 
+[Model Analyzer] Creating model config: tiny_cv_classifier_config_2
+[Model Analyzer]   Setting dynamic_batching to {'max_queue_delay_microseconds': 0}
+[Model Analyzer]   Setting instance_group to [{'kind': 'KIND_CPU', 'count': 2}]
+[Model Analyzer]   Setting max_batch_size to 16
+[Model Analyzer] 
+[Model Analyzer] Creating model config: tiny_cv_classifier_config_3
+[Model Analyzer]   Setting dynamic_batching to {'max_queue_delay_microseconds': 0}
+[Model Analyzer]   Setting instance_group to [{'kind': 'KIND_CPU', 'count': 2}]
+[Model Analyzer]   Setting max_batch_size to 32
+[Model Analyzer] 
+[Model Analyzer] Creating model config: tiny_cv_classifier_config_4
+[Model Analyzer]   Setting dynamic_batching to {'max_queue_delay_microseconds': 0}
+[Model Analyzer]   Setting instance_group to [{'kind': 'KIND_CPU', 'count': 4}]
+[Model Analyzer]   Setting max_batch_size to 16
+[Model Analyzer] 
+[Model Analyzer] Creating model config: tiny_cv_classifier_config_5
+[Model Analyzer]   Setting dynamic_batching to {'max_queue_delay_microseconds': 0}
+[Model Analyzer]   Setting instance_group to [{'kind': 'KIND_CPU', 'count': 4}]
+[Model Analyzer]   Setting max_batch_size to 32
+[Model Analyzer] 
+[Model Analyzer] Creating model config: tiny_cv_classifier_config_6
+[Model Analyzer]   Setting dynamic_batching to {'max_queue_delay_microseconds': 250}
+[Model Analyzer]   Setting instance_group to [{'kind': 'KIND_CPU', 'count': 1}]
+[Model Analyzer]   Setting max_batch_size to 16
+[Model Analyzer] 
+[Model Analyzer] Creating model config: tiny_cv_classifier_config_7
+[Model Analyzer]   Setting dynamic_batching to {'max_queue_delay_microseconds': 250}
+[Model Analyzer]   Setting instance_group to [{'kind': 'KIND_CPU', 'count': 1}]
+[Model Analyzer]   Setting max_batch_size to 32
+[Model Analyzer] 
+[Model Analyzer] Creating model config: tiny_cv_classifier_config_8
+[Model Analyzer]   Setting dynamic_batching to {'max_queue_delay_microseconds': 250}
+[Model Analyzer]   Setting instance_group to [{'kind': 'KIND_CPU', 'count': 2}]
+[Model Analyzer]   Setting max_batch_size to 16
+[Model Analyzer] 
+[Model Analyzer] Creating model config: tiny_cv_classifier_config_9
+[Model Analyzer]   Setting dynamic_batching to {'max_queue_delay_microseconds': 250}
+[Model Analyzer]   Setting instance_group to [{'kind': 'KIND_CPU', 'count': 2}]
+[Model Analyzer]   Setting max_batch_size to 32
+[Model Analyzer] 
+[Model Analyzer] Creating model config: tiny_cv_classifier_config_10
+[Model Analyzer]   Setting dynamic_batching to {'max_queue_delay_microseconds': 250}
+[Model Analyzer]   Setting instance_group to [{'kind': 'KIND_CPU', 'count': 4}]
+[Model Analyzer]   Setting max_batch_size to 16
+[Model Analyzer] 
+[Model Analyzer] Creating model config: tiny_cv_classifier_config_11
+[Model Analyzer]   Setting dynamic_batching to {'max_queue_delay_microseconds': 250}
+[Model Analyzer]   Setting instance_group to [{'kind': 'KIND_CPU', 'count': 4}]
+[Model Analyzer]   Setting max_batch_size to 32
+[Model Analyzer] 
+[Model Analyzer] Profiling tiny_cv_classifier_config_0: client batch size=8, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_0: client batch size=8, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_0: client batch size=8, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_0: client batch size=16, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_0: client batch size=16, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_0: client batch size=16, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_1: client batch size=8, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_1: client batch size=8, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_1: client batch size=8, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_1: client batch size=16, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_1: client batch size=16, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_1: client batch size=16, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_2: client batch size=8, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_2: client batch size=8, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_2: client batch size=8, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_2: client batch size=16, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_2: client batch size=16, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_2: client batch size=16, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_3: client batch size=8, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_3: client batch size=8, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_3: client batch size=8, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_3: client batch size=16, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_3: client batch size=16, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_3: client batch size=16, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_4: client batch size=8, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_4: client batch size=8, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_4: client batch size=8, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_4: client batch size=16, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_4: client batch size=16, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_4: client batch size=16, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_5: client batch size=8, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_5: client batch size=8, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_5: client batch size=8, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_5: client batch size=16, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_5: client batch size=16, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_5: client batch size=16, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_6: client batch size=8, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_6: client batch size=8, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_6: client batch size=8, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_6: client batch size=16, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_6: client batch size=16, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_6: client batch size=16, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_7: client batch size=8, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_7: client batch size=8, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_7: client batch size=8, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_7: client batch size=16, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_7: client batch size=16, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_7: client batch size=16, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_8: client batch size=8, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_8: client batch size=8, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_8: client batch size=8, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_8: client batch size=16, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_8: client batch size=16, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_8: client batch size=16, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_9: client batch size=8, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_9: client batch size=8, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_9: client batch size=8, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_9: client batch size=16, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_9: client batch size=16, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_9: client batch size=16, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_10: client batch size=8, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_10: client batch size=8, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_10: client batch size=8, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_10: client batch size=16, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_10: client batch size=16, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_10: client batch size=16, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_11: client batch size=8, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_11: client batch size=8, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_11: client batch size=8, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_11: client batch size=16, concurrency=4
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_11: client batch size=16, concurrency=8
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profiling tiny_cv_classifier_config_11: client batch size=16, concurrency=16
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] 
+[Model Analyzer] Done with brute mode search.
+[Model Analyzer] 
+[Model Analyzer] Saved checkpoint to /workspace/profiling/results/checkpoints/0.ckpt
+[Model Analyzer] Profile complete. Profiled 13 configurations for models: ['tiny_cv_classifier']
+[Model Analyzer] 
+[Model Analyzer] WARNING: GPU output field "gpu_used_memory", has no data
+[Model Analyzer] WARNING: GPU output field "gpu_utilization", has no data
+[Model Analyzer] WARNING: GPU output field "gpu_power_usage", has no data
+[Model Analyzer] WARNING: Server output field "gpu_used_memory", has no data
+[Model Analyzer] WARNING: Server output field "gpu_utilization", has no data
+[Model Analyzer] WARNING: Server output field "gpu_power_usage", has no data
+[Model Analyzer] Exporting inference metrics to /workspace/profiling/results/reports/results/metrics-model-inference.csv
+[Model Analyzer] Exporting Summary Report to /workspace/profiling/results/reports/reports/summaries/tiny_cv_classifier/result_summary.html
+[Model Analyzer] Generating detailed reports for the best configurations tiny_cv_classifier_config_11,tiny_cv_classifier_config_4,tiny_cv_classifier_config_5:
+[Model Analyzer] Exporting Detailed Report to /workspace/profiling/results/reports/reports/detailed/tiny_cv_classifier_config_11/detailed_report.html
+[Model Analyzer] Exporting Detailed Report to /workspace/profiling/results/reports/reports/detailed/tiny_cv_classifier_config_4/detailed_report.html
+[Model Analyzer] Exporting Detailed Report to /workspace/profiling/results/reports/reports/detailed/tiny_cv_classifier_config_5/detailed_report.html

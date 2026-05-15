@@ -1,0 +1,8 @@
+# HELP custom_inference_processing_seconds_total Суммарное реальное время обработки инференс-запросов в секундах
+# TYPE custom_inference_processing_seconds_total counter
+custom_inference_processing_seconds_total{model="simple_adder",version="1"} 4.741700013255468e-05
+custom_inference_processing_seconds_total{model="tiny_cv_classifier",version="1"} 0.0008295829993585357
+# HELP custom_inflight_requests Текущее количество инференс-запросов в обработке
+# TYPE custom_inflight_requests gauge
+custom_inflight_requests{model="simple_adder",version="1"} 0
+custom_inflight_requests{model="tiny_cv_classifier",version="1"} 0
